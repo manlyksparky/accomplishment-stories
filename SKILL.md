@@ -1,6 +1,6 @@
 ---
 name: soar-accomplishment-stories
-description: Turns work experiences into SOAR accomplishment stories and statements for CVs, LinkedIn profiles, end-of-year reviews and CV summaries. Use when asked to write achievement bullets, accomplishment statements, a CV summary or a performance-review statement.
+description: Writes and audits SOAR accomplishment statements for CVs/résumés, LinkedIn, end-of-year or performance reviews and CV summaries. Use to write, rewrite, strengthen or score achievement bullets, self-appraisals, brag docs or promotion cases.
 ---
 
 # SOAR accomplishment stories
@@ -19,6 +19,11 @@ Build every story in this order:
 | **R — Results** | Quantifiable impact | What changed, with numbers: £/$/€, %, #, time saved, users reached. |
 
 The full story uses all four parts. Short formats (CV bullets) keep mainly **Action + Result** and borrow just enough Situation to show scope. See `references/soar-examples.md` for worked examples from story to bullet.
+
+## Two modes
+
+- **Write mode** (default): the user describes something they did and wants statements written. Follow the Workflow below.
+- **Audit mode**: the user pastes existing bullets, a CV, a LinkedIn section or a review draft and asks to check, score, improve or rewrite it. Follow **Audit mode** further down.
 
 ## Workflow
 
@@ -85,6 +90,47 @@ Run each statement against this list and fix any that fail:
 - Give the final statements first, ready to paste.
 - For CV and LinkedIn, offer **2 variants** of any important bullet (e.g. one led by the result, one led by the action).
 - Then list any `[confirm]` items and the follow-up questions that would make the statements stronger.
+
+## Audit mode
+
+Use this when the user hands over bullets that already exist.
+
+### 1. Score each bullet
+Score every bullet out of **5**, one point for each:
+
+| # | Check | Passes when |
+|---|---|---|
+| 1 | **Strong opener** | Starts with a strong past-tense action verb, not one marked *weak opener* in `references/action-verbs.md` |
+| 2 | **No banned phrasing** | No "responsible for", "managed", "duties included", "helped with", "worked on", "involved in" |
+| 3 | **Number** | Has a figure: £/$/€, %, #, time or scale |
+| 4 | **Result** | Says what changed, not just what was done |
+| 5 | **Concise** | Fits the destination's length (CV ≤ 2–3 lines) with no filler |
+
+### 2. Flag problems
+Mark each bullet with any of these flags:
+- 🚩 **"Responsible for" / banned phrase**: quote the phrase.
+- 🔢 **Missing number**: no £/$/€, %, # or scale.
+- 🔁 **Repeated verb**: the same opening verb is used in another bullet in the same role (or more than twice across the whole CV). Name the other bullet.
+- 🎯 **Duty, not result**: describes the job rather than an outcome.
+- ✂️ **Too long**: over the length limit.
+
+### 3. Report
+Show a table first, so the user sees the whole picture:
+
+| # | Original bullet | Score | Flags |
+|---|---|---|---|
+
+Then give the overall picture in 1–2 lines: average score, the most common problem, and which verbs are overused.
+
+### 4. Rewrite
+Rewrite every bullet that scored below 5:
+- Keep every fact from the original. Don't add numbers, scope or outcomes the user hasn't given.
+- Where a number is missing, write the stronger version with a placeholder like `[X%]` or `[# users]`, and list what to fill in.
+- Use a different opening verb for each bullet in the same role.
+- Show **before → after** for each rewritten bullet, with its new score.
+
+### 5. Ask for the missing facts
+End with the questions that would fill the placeholders, grouped by bullet (use `references/discovery-questions.md`). Once the user answers, update the rewrites.
 
 ## References
 - `references/soar-examples.md`: worked SOAR stories, before/after rewrites and sample statements
