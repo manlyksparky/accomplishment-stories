@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: no-numbers-eoy-review
+expected_outcome: |
+  A first-person end-of-year review statement built on SOAR, with the obstacle made explicit.
+  Since the user has no numbers, the skill proposes honest proxies (e.g. number of interviews,
+  number of roadmap items changed, teams influenced) marked to confirm, or asks for them.
+  It must not fabricate percentages or revenue.

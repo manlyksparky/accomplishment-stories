@@ -2,6 +2,34 @@
 
 A Claude skill for turning work experiences into strong, quantified accomplishment statements for **CVs**, **LinkedIn profiles**, **end-of-year reviews** and **CV summaries**, using the SOAR framework.
 
+## Install
+
+The skill's name is `accomplishment-stories`, the same as this repo.
+
+### Claude Code
+
+Clone it into your personal skills folder, so it's available in every project:
+
+```bash
+git clone https://github.com/manlyksparky/accomplishment-stories ~/.claude/skills/accomplishment-stories
+```
+
+Or into one project only:
+
+```bash
+git clone https://github.com/manlyksparky/accomplishment-stories .claude/skills/accomplishment-stories
+```
+
+To update later: `git -C ~/.claude/skills/accomplishment-stories pull`
+
+### Claude apps (claude.ai, desktop, mobile)
+
+1. On this page, click **Code → Download ZIP**.
+2. In Claude, open the Skills section of Settings and upload the ZIP as it is (don't unzip it).
+3. Make sure Skills are turned on for your account. On Team and Enterprise plans, an admin may need to allow them.
+
+Then just ask, e.g. *"Audit my CV bullets"*. Claude picks the skill up from the request.
+
 ## The SOAR framework
 
 | Step | Covers | Example |
@@ -40,16 +68,17 @@ If details are missing, Claude asks a few targeted questions first: what the con
 ## Files
 
 ```
-soar-accomplishment-stories/
+accomplishment-stories/
 ├── SKILL.md                       # Workflow and rules Claude follows
 ├── README.md                      # This file
 ├── LICENSE                        # MIT
-└── references/
-    ├── action-verbs.md            # Past-tense verbs across 8 skill areas: Administration, Finance, Management,
-    │                              #   Communication, Technical, Consulting & Services, Coaching & Training, Tech
-    ├── discovery-questions.md     # Questions to bring accomplishments and numbers to the surface
-    ├── soar-examples.md           # Worked SOAR stories, before/after rewrites, sample statements
-    └── cv-summary.md              # Rules and template for the CV summary / branding statement
+├── references/
+│   ├── action-verbs.md            # Past-tense verbs across 8 skill areas: Administration, Finance, Management,
+│   │                              #   Communication, Technical, Consulting & Services, Coaching & Training, Tech
+│   ├── discovery-questions.md     # Questions to bring accomplishments and numbers to the surface
+│   ├── soar-examples.md           # Worked SOAR stories, before/after rewrites, sample statements
+│   └── cv-summary.md              # Rules and template for the CV summary / branding statement
+└── evals/                         # Test cases (see Testing)
 ```
 
 ## Quick tips
@@ -63,6 +92,25 @@ soar-accomplishment-stories/
 ## Words to avoid
 
 managed · responsible for · duties included · helped with · worked on · involved in · successfully · various
+
+## Testing
+
+`evals/` holds five test cases. Each has the prompt, a description of a good result and a set of pass/fail checks:
+
+| Case | What it checks |
+|---|---|
+| `vague-cv-bullet` | Drops "responsible for", opens with a strong verb, asks for the result instead of inventing a number |
+| `team-win-credit` | Credits a team win accurately (no "Led" for one of 6 designers) and asks what you personally did |
+| `no-numbers-eoy-review` | Writes a first-person review with an explicit obstacle and offers honest proxies instead of made-up metrics |
+| `audit-mode-cv-bullets` | Scores 4 bullets, flags "responsible for", the repeated "Developed" and missing numbers, then rewrites with distinct verbs |
+| `cv-summary-product-designer` | Branded headline, no "I", 60–90 words, an "Areas of expertise" line, and only the facts given |
+
+Run them after any change to see whether it made the skill better or worse:
+
+- **Claude Code** (v2.1.269 or later), from the skill folder: `claude plugin eval . --allow-tools Write,Edit,Bash`. It runs each case with and without the skill and writes a report to `evals/results/`. These are real, billed model runs.
+- **In Claude**, with the skill-creator skill: ask it to run this skill's evals and compare against a baseline.
+
+When you add a case, copy an existing folder and keep the same format.
 
 ## Licence
 

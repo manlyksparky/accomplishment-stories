@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: cv-summary-product-designer
+expected_outcome: |
+  A CV summary following references/cv-summary.md: a branded headline title (not the word
+  "Summary") aimed at senior product design, a value-proposition paragraph of about 60-90 words
+  in implied first person (no "I"), and an "Areas of expertise" line with 8-12 keywords
+  separated by |. It uses only the facts given and does not invent achievements or figures.

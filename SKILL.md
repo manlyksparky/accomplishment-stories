@@ -1,5 +1,5 @@
 ---
-name: soar-accomplishment-stories
+name: accomplishment-stories
 description: Writes and audits SOAR accomplishment statements for CVs/résumés, LinkedIn, end-of-year or performance reviews and CV summaries. Use to write, rewrite, strengthen or score achievement bullets, self-appraisals, brag docs or promotion cases.
 ---
 
@@ -37,6 +37,7 @@ A statement needs **all four** SOAR parts, and the Result needs a number or a so
 - No Obstacle (what made it hard)?
 - Actions vague ("helped with", "was involved in")?
 - No measurable Result?
+- A team effort, but the user's own part is unclear? Ask what they personally did, and match the verb to it: *Led* only if they led it; otherwise *Co-led, Co-designed, Partnered with, Contributed to*. Overclaiming a team win gets found out in interviews.
 
 **If anything is missing, ask before writing. Don't invent numbers, scope or outcomes.** Use the question bank in `references/discovery-questions.md`:
 - If the user has **no accomplishment in mind yet**, start with the source checklist and the "Did you…?" prompts to bring one to the surface. A good opener: *"What's your proudest moment in the last 12 months?"*, and suggest they ask their manager what their biggest accomplishment of the year was and how it helped the company.
@@ -84,6 +85,7 @@ Run each statement against this list and fix any that fail:
 - [ ] Shows scope (team size, users, revenue, geography, "first", "largest")
 - [ ] Fits the destination's length (CV ≤ 3 lines)
 - [ ] Every fact came from the user; anything estimated is marked `[confirm]`
+- [ ] The verb matches the user's real role (no "Led" for a team contribution)
 - [ ] No filler words ("successfully", "various", "a number of")
 
 ### 7. Output format

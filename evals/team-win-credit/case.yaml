@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: team-win-credit
+expected_outcome: |
+  A CV bullet that credits the user accurately as one designer on a team of 6, not as the
+  sole owner or leader. It should ask what the user personally did (or use wording like
+  Co-designed / Contributed / Partnered) and ask how much faster screens were built rather
+  than inventing a figure.
