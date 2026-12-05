@@ -21,6 +21,9 @@ Ask Claude for what you need and say where it's going:
 - "Turn this into an end-of-year review statement: …"
 - "Write my CV summary. I'm targeting senior product design roles"
 - "Help me find accomplishments from this year. I don't know where to start"
+- "Audit my CV bullets" (paste them in)
+
+**Audit mode** scores each existing bullet out of 5, flags "responsible for" and other weak phrasing, missing numbers and repeated verbs, then rewrites them with a before → after for each.
 
 If details are missing, Claude asks a few targeted questions first: what the context was, what made it hard, what you did, and what changed (with numbers). It won't invent figures. Anything estimated is marked `[confirm]`.
 
@@ -40,6 +43,7 @@ If details are missing, Claude asks a few targeted questions first: what the con
 soar-accomplishment-stories/
 ├── SKILL.md                       # Workflow and rules Claude follows
 ├── README.md                      # This file
+├── LICENSE                        # MIT
 └── references/
     ├── action-verbs.md            # Past-tense verbs across 8 skill areas: Administration, Finance, Management,
     │                              #   Communication, Technical, Consulting & Services, Coaching & Training, Tech
@@ -60,6 +64,6 @@ soar-accomplishment-stories/
 
 managed · responsible for · duties included · helped with · worked on · involved in · successfully · various
 
-## Source
+## Licence
 
-Built from LHH career-transition material (SOAR stories, accomplishment questions, action-verb list and professional-brand guidance), with added verbs and examples for product, design and engineering.
+MIT. See [LICENSE](LICENSE).
