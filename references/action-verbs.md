@@ -6,27 +6,29 @@ Use these to open the **Actions** part of a SOAR story and every CV, LinkedIn or
 
 ## General skill areas
 
+† = **weak opener**. Fine inside a sentence, but don't start a bullet with it; pick a stronger verb from the same column.
+
 | Administration | Finance | Management | Communication | Technical | Consulting & Services | Coaching & Training |
 |---|---|---|---|---|---|---|
 | Approved | Administered | Administered | Activated | Activated | Advised | Advised |
 | Archived | Analysed | Allocated | Conducted | Assembled | Answered | Clarified |
-| Arranged | Anticipated | Analysed | Consolidated | Built | Appreciated | Coached |
+| Arranged | Anticipated | Analysed | Consolidated | Built | Appreciated † | Coached |
 | Calculated | Audited | Anticipated | Convinced | Calculated | Arranged | Communicated |
-| Carried out | Balanced | Assigned | Declared | Centralised | Changed | Constituted |
+| Carried out | Balanced | Assigned | Declared † | Centralised | Changed | Constituted † |
 | Compiled | Budgeted | Audited | Developed | Checked | Clarified | Developed |
-| Created | Calculated | Authorised | Exploited | Created | Demonstrated | Encouraged |
+| Created | Calculated | Authorised | Exploited † | Created | Demonstrated | Encouraged |
 | Decentralised | Carried out | Centralised | Expressed | Decentralised | Detected | Explained |
 | Documented | Consolidated | Certified | Formulated | Designed | Diagnosed | Facilitated |
 | Extracted | Counted | Consolidated | Identified | Drew | Evaluated | Guided |
 | Implemented | Earned | Coordinated | Influenced | Finished | Explained | Instructed |
 | Inspected | Engaged | Created | Interpreted | Generated | Facilitated | Led |
-| Listed | Estimated | Decentralised | Launched | Implemented | Guided | Overcame |
+| Listed † | Estimated | Decentralised | Launched | Implemented | Guided | Overcame |
 | Organised | Marketed | Delegated | Motivated | Improved | Intervened | Planned out |
 | Processed | Predicted | Devised | Negotiated | Inventoried | Launched | Put into practice |
-| Purchased | Regulated | Established | Optimised | Modernised | Listened | Reinforced |
-| Registered | Succeeded | Evaluated | Presented | Programmed | Monitored | Reorganised |
-| Simplified | | Generated | Processed | Remodelled | Optimised | Revalued |
-| Took delivery | | Hired | Recruited | Repaired | Presented | Stimulated |
+| Purchased | Regulated | Established | Optimised | Modernised | Listened † | Reinforced |
+| Registered | Succeeded † | Evaluated | Presented | Programmed | Monitored | Reorganised |
+| Simplified | | Generated | Processed | Remodelled | Optimised | Revalued † |
+| Took delivery † | | Hired | Recruited | Repaired | Presented | Stimulated |
 | Wrote | | Reorganised | Translated | Rebuilt | Represented | Trained |
 | | | Supervised | | | | |
 
@@ -50,13 +52,13 @@ Use these to open the **Actions** part of a SOAR story and every CV, LinkedIn or
 | Drove | Crafted | Instrumented |
 | Aligned | Facilitated (workshops) | Containerised |
 | Championed | Synthesised | Implemented |
-| Spearheaded | Audited (UX / accessibility) | Hardened |
+| Led | Audited (UX / accessibility) | Hardened |
 | Pioneered | Usability-tested | Modernised |
 | Unblocked | Iterated | Open-sourced |
 | Introduced | Art-directed | Reduced (latency / cost) |
 | Negotiated (scope) | Branded | Accelerated |
 | Partnered | Animated | Prototyped (in code) |
-| Translated (user needs into …) | Elevated | Productionised |
+| Translated (user needs into …) | Refined | Productionised |
 | Measured | Localised | Tested |
 | Increased (activation, retention) | Codified (design system) | Secured |
 
@@ -71,6 +73,22 @@ Use these to open the **Actions** part of a SOAR story and every CV, LinkedIn or
 | Participated in research | Conducted / Synthesised research from |
 | Made improvements to performance | Cut load time by … / Optimised … |
 | Supported engineers | Unblocked / Partnered with / Paired with engineers to … |
+
+### Weak openers and swaps
+
+| Weak opener | Try instead |
+|---|---|
+| Appreciated | Recognised, Valued (inside a sentence only) |
+| Constituted | Formed, Established, Set up |
+| Declared | Announced, Presented |
+| Exploited | Used, Capitalised on, Applied |
+| Succeeded | Achieved, Delivered, Exceeded |
+| Listened | Gathered, Interviewed, Synthesised (feedback) |
+| Listed | Catalogued, Compiled |
+| Took delivery | Received, Procured |
+| Revalued | Reassessed, Re-priced |
+
+Also avoid buzzwords that read as filler or AI-written: *Spearheaded, Leveraged, Elevated, Orchestrated, Utilised, Synergised*.
 
 ### Qualifier openers (for when numbers are thin)
 - Developed the **first** …
