@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: job-ad-tailoring
+expected_outcome: |
+  Job-match mode: a table of the ad's requirements (marking must-haves) mapped to the user's
+  evidence with a strength rating. Bullets reordered so the AI/chatbot, research and React
+  prototyping evidence lead. The ad's terms ("user research", "AI", "prototyping in code" or
+  "React") are mirrored where they truly fit, without adding skills the user lacks. Gaps are
+  called out: mentoring and A/B testing have no evidence, and years of experience aren't shown;
+  the response asks about these rather than inventing them.

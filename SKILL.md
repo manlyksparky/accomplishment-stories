@@ -1,6 +1,6 @@
 ---
 name: accomplishment-stories
-description: Writes and audits SOAR accomplishment statements for CVs/résumés, LinkedIn, end-of-year or performance reviews and CV summaries. Use to write, rewrite, strengthen or score achievement bullets, self-appraisals, brag docs or promotion cases.
+description: Writes, audits and tailors SOAR accomplishment statements for CVs/résumés, LinkedIn, end-of-year or performance reviews and CV summaries. Use to write, rewrite, score or match achievement bullets to a job ad, and for self-appraisals, brag docs or promotion cases.
 ---
 
 # SOAR accomplishment stories
@@ -24,6 +24,9 @@ The full story uses all four parts. Short formats (CV bullets) keep mainly **Act
 
 - **Write mode** (default): the user describes something they did and wants statements written. Follow the Workflow below.
 - **Audit mode**: the user pastes existing bullets, a CV, a LinkedIn section or a review draft and asks to check, score, improve or rewrite it. Follow **Audit mode** further down.
+- **Job-match mode**: the user pastes a job ad (with or without their CV) and wants to tailor their CV or profile to it. Follow `references/job-matching.md`: list the ad's requirements, map the user's evidence to each, reorder, mirror the ad's keywords honestly and point out the gaps. It combines with the other modes: audit the bullets, then tailor them, or write new ones aimed at the ad.
+
+If the user pastes a job ad in any mode, use it: it decides which accomplishments come first and which keywords to use.
 
 ## Workflow
 
@@ -62,11 +65,14 @@ Choose the strongest, most specific past-tense verb from `references/action-verb
 - Keep mainly the **Action + Result**; save the detail for the portfolio.
 - **Never** use "managed" or "responsible for" (or "duties included", "helped with", "worked on" as an opener).
 - Pattern: `[Strong verb] [what] [for whom/at what scale], [result with a number] [by/through how].`
-- Choose the accomplishments most relevant to the target role.
+- Choose the accomplishments most relevant to the target role. With a job ad, use `references/job-matching.md` to decide; without one, ask what role they're targeting.
 
 #### LinkedIn
-- The same bullet rules as a CV, but one bullet may run a line longer and the tone can be a little warmer and first-person-neutral (no "I").
-- 3–5 bullets per role, each starting with an action verb, the most relevant first.
+Follow `references/linkedin.md` for the limits and structure. In short:
+- **Headline:** 220 characters max; the role and main keyword in the first ~60, since that's all the feed shows.
+- **About:** 2,600 characters max (aim for 1,500–2,200); the first ~200 characters must work on their own, because that's what shows before "see more". First person is fine here.
+- **Experience:** 2,000 characters per role; 3–5 bullets, each with the same rules as a CV but allowed to run a line longer, the most relevant first.
+- Plain text only (LinkedIn shows no markdown), and **report the character count** for every field you write.
 
 #### End-of-year review statement
 - Fuller than a CV: **one short paragraph (3–5 sentences)** per accomplishment, written in the first person ("I…").
@@ -139,3 +145,5 @@ End with the questions that would fill the placeholders, grouped by bullet (use 
 - `references/action-verbs.md`: past-tense action verbs by skill area, including Tech (Product, Design, Engineering)
 - `references/discovery-questions.md`: questions that bring accomplishments and numbers to the surface
 - `references/cv-summary.md`: rules and template for the CV summary / branding statement
+- `references/job-matching.md`: tailoring a CV or profile to a job ad (requirements, evidence, keywords, gaps)
+- `references/linkedin.md`: LinkedIn character limits and how to write the headline, About and Experience sections

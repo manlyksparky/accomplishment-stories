@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: linkedin-headline-about
+expected_outcome: |
+  A LinkedIn headline under 220 characters with the role and main keyword in the first ~60
+  characters, and an About section under 2,600 characters whose first ~200 characters work as a
+  standalone hook. Plain text with no markdown. Character counts are reported for each field. Only
+  the facts given are used; any proof points needing numbers are asked for or left as placeholders.

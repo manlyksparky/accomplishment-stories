@@ -50,8 +50,12 @@ Ask Claude for what you need and say where it's going:
 - "Write my CV summary. I'm targeting senior product design roles"
 - "Help me find accomplishments from this year. I don't know where to start"
 - "Audit my CV bullets" (paste them in)
+- "Tailor my CV to this job ad" (paste the ad and your bullets)
+- "Write my LinkedIn headline and About section"
 
 **Audit mode** scores each existing bullet out of 5, flags "responsible for" and other weak phrasing, missing numbers and repeated verbs, then rewrites them with a before → after for each.
+
+**Job-match mode** takes a job ad, lists what it asks for, maps your evidence to each requirement, reorders your bullets, mirrors the ad's keywords (only where true) for screening software, and points out the gaps.
 
 If details are missing, Claude asks a few targeted questions first: what the context was, what made it hard, what you did, and what changed (with numbers). It won't invent figures. Anything estimated is marked `[confirm]`.
 
@@ -60,7 +64,7 @@ If details are missing, Claude asks a few targeted questions first: what the con
 | Destination | Format | Key rules |
 |---|---|---|
 | **CV** | 1 bullet, ≤ 2–3 lines | Lead with the strongest verb; quantify (£/$/€, %, #) or qualify ("Developed the first…"); focus on Action + Result; never "managed" or "responsible for" |
-| **LinkedIn** | 3–5 bullets per role | The same as a CV, with a little more room and a slightly warmer tone; most relevant first |
+| **LinkedIn** | Headline ≤ 220 · About ≤ 2,600 · Experience ≤ 2,000 per role | Role and keyword in the headline's first ~60 characters; About hook in the first ~200; plain text; character counts reported |
 | **End-of-year review** | Short first-person paragraph | All four SOAR parts, obstacle explicit, business impact plus what it enables next; one-line headline on top |
 | **CV summary** | Headline + paragraph + keywords | Branded title (not "Summary"), 3–4 sentence value proposition, "Areas of expertise" line split by `\|` |
 | **Full SOAR story** | Four headings | For interview prep and portfolio case studies |
@@ -77,7 +81,9 @@ accomplishment-stories/
 │   │                              #   Communication, Technical, Consulting & Services, Coaching & Training, Tech
 │   ├── discovery-questions.md     # Questions to bring accomplishments and numbers to the surface
 │   ├── soar-examples.md           # Worked SOAR stories, before/after rewrites, sample statements
-│   └── cv-summary.md              # Rules and template for the CV summary / branding statement
+│   ├── cv-summary.md              # Rules and template for the CV summary / branding statement
+│   ├── job-matching.md            # Tailoring to a job ad: requirements, evidence, keywords, gaps
+│   └── linkedin.md                # LinkedIn character limits and section structure
 └── evals/                         # Test cases (see Testing)
 ```
 
@@ -95,7 +101,7 @@ managed · responsible for · duties included · helped with · worked on · inv
 
 ## Testing
 
-`evals/` holds five test cases. Each has the prompt, a description of a good result and a set of pass/fail checks:
+`evals/` holds seven test cases. Each has the prompt, a description of a good result and a set of pass/fail checks:
 
 | Case | What it checks |
 |---|---|
@@ -104,6 +110,8 @@ managed · responsible for · duties included · helped with · worked on · inv
 | `no-numbers-eoy-review` | Writes a first-person review with an explicit obstacle and offers honest proxies instead of made-up metrics |
 | `audit-mode-cv-bullets` | Scores 4 bullets, flags "responsible for", the repeated "Developed" and missing numbers, then rewrites with distinct verbs |
 | `cv-summary-product-designer` | Branded headline, no "I", 60–90 words, an "Areas of expertise" line, and only the facts given |
+| `job-ad-tailoring` | Maps an AI design role's requirements to 4 bullets, puts the AI work first, mirrors keywords, flags mentoring and A/B testing as gaps |
+| `linkedin-headline-about` | Headline ≤ 220 with the role in the first 60, About ≤ 2,600 with a standalone hook, counts reported, no markdown |
 
 Run them after any change to see whether it made the skill better or worse:
 
